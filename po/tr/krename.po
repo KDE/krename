@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: krename\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:01+0000\n"
-"PO-Revision-Date: 2026-11-16 19:22+0300\n"
+"PO-Revision-Date: 2026-11-26 18:24+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -608,8 +608,8 @@ msgid ""
 "<qt>Find and replace strings and regular expressions in the renamed filename."
 "</qt>"
 msgstr ""
-"<qt>Yeniden adlandırılan dosya adındaki karakter dizilerini ve düzenli "
-"ifadeleri bul ve değiştir.</qt>"
+"<qt>Yeniden adlandırılan dosya adındaki dizgelerni ve düzenli ifadeleri bul "
+"ve değiştir.</qt>"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonFind)
 #. i18n: ectx: property (text), widget (QPushButton, buttonFindSimple)
@@ -978,7 +978,7 @@ msgstr "numara (başa sıfır koymak için ##, ###, … seçeneklerini de deneyi
 #: krenameimpl.cpp:480
 #, kde-format
 msgid "counter with custom start value 0 and custom stepping 1"
-msgstr "Özel başlangıç değeri olarak 0 ve artım değeri olarak 1 kullanan sayaç"
+msgstr "özel başlangıç değeri olarak 0 ve artım değeri olarak 1 kullanan sayaç"
 
 #: krenameimpl.cpp:481
 #, kde-format
@@ -993,7 +993,7 @@ msgstr "eski dosya adındaki x–y karakterleri arası"
 #: krenameimpl.cpp:483
 #, kde-format
 msgid "y characters of old filename starting at x"
-msgstr "Eski dosya adının x’ten başlayan y karakteri"
+msgstr "eski dosya adının x’ten başlayan y karakteri"
 
 #: krenameimpl.cpp:484
 #, kde-format
@@ -1027,7 +1027,7 @@ msgstr "adın baş ve sonundaki boşlukları yok say"
 #: krenameimpl.cpp:489
 #, kde-format
 msgid "strip whitespaces leading and trailing of an arbitrary string"
-msgstr "bir karakter dizisinin başındaki ve sonundaki boşlukları temizle"
+msgstr "bir dizgenin başındaki ve sonundaki boşlukları temizle"
 
 #: krenameimpl.cpp:490
 #, kde-format
@@ -2112,7 +2112,7 @@ msgstr "Ara bir Düzenli &İfade"
 #: replaceitemdlg.ui:57
 #, kde-format
 msgid "&Process tokens in replace string"
-msgstr "Yeniden değiştirme karakter dizisindeki işaretleri &işle"
+msgstr "Yeniden değiştirme dizgisindeki işaretleri &işle"
 
 #. i18n: ectx: property (text), widget (QTableWidget, list)
 #: replacewidget.ui:32
