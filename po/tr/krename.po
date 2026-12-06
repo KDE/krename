@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: krename\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:01+0000\n"
-"PO-Revision-Date: 2026-11-26 18:24+0300\n"
+"PO-Revision-Date: 2026-12-05 21:42+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -608,7 +608,7 @@ msgid ""
 "<qt>Find and replace strings and regular expressions in the renamed filename."
 "</qt>"
 msgstr ""
-"<qt>Yeniden adlandırılan dosya adındaki dizgelerni ve düzenli ifadeleri bul "
+"<qt>Yeniden adlandırılan dosya adındaki dizgeleri ve düzenli ifadeleri bul "
 "ve değiştir.</qt>"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonFind)
@@ -2112,7 +2112,7 @@ msgstr "Ara bir Düzenli &İfade"
 #: replaceitemdlg.ui:57
 #, kde-format
 msgid "&Process tokens in replace string"
-msgstr "Yeniden değiştirme dizgisindeki işaretleri &işle"
+msgstr "Yeniden değiştirme dizgesindeki işaretleri &işle"
 
 #. i18n: ectx: property (text), widget (QTableWidget, list)
 #: replacewidget.ui:32
@@ -2204,7 +2204,7 @@ msgstr "İlk Değer"
 #: scriptplugin.cpp:247
 #, kde-format
 msgid "String"
-msgstr "Dizi"
+msgstr "Dizge"
 
 #: scriptplugin.cpp:248
 #, kde-format
@@ -2729,7 +2729,7 @@ msgstr "Yazıçevrimi yapılmış özgün dosya adını baş harfleri BÜYÜK ol
 #: translitplugin.cpp:85
 #, kde-format
 msgid "Transliterates the string following the semicolon"
-msgstr "Noktalı virgülden sonra dizinin yazıçevrimini yapar"
+msgstr "Noktalı virgülden sonra dizgenin yazıçevrimini yapar"
 
 #: translitplugin.cpp:87
 #, kde-format
